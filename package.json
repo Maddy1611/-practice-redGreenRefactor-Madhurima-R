@@ -1,0 +1,24 @@
+{
+  "name": "-practice-redgreenrefactor-madhurima-r",
+  "version": "1.0.0",
+  "description": "",
+  "main": "countvowels.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maddy1611/-practice-redGreenRefactor-Madhurima-R.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Maddy1611/-practice-redGreenRefactor-Madhurima-R/issues"
+  },
+  "homepage": "https://github.com/Maddy1611/-practice-redGreenRefactor-Madhurima-R#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
